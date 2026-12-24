@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+  command = "echo Static site ready"
+
+[[redirects]]
+  from = "/projects/:slug/app"
+  to = "/projects/:slug/app/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/:slug"
+  to = "/projects/:slug/"
+  status = 301
